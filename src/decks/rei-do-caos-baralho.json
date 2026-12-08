@@ -1,0 +1,1624 @@
+{
+  "name": "Rei do Caos - Baralho Principal",
+  "nameId": "rdc_principal",
+  "description": "União dos baralhos Pedro Álvares Cabral, O Ouro Recuperado e Pacote Verde e Amarelo, sem cartas repetidas.",
+  "watermark": "RDC",
+  "expansion": false,
+  "patreon": false,
+  "blackCards": [
+    {
+      "text": "Eu sempre defendi que ____.",
+      "pick": 1
+    },
+    {
+      "text": "Pior mesmo só se for aquele ____ do Felipe Neto.",
+      "pick": 1
+    },
+    {
+      "text": "O cara adora ____ e se acha o pica das galáxias.",
+      "pick": 1
+    },
+    {
+      "text": "HUE HUE HUE é uma maneira dos brasileiros dizerem ____.",
+      "pick": 1
+    },
+    {
+      "text": "Você quebrou o ____? ",
+      "pick": 1
+    },
+    {
+      "text": "Que cheiro é esse? É ____.",
+      "pick": 1
+    },
+    {
+      "text": "A novela Avenida Brasil é melhor que ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu vejo ____.",
+      "pick": 1
+    },
+    {
+      "text": "O que Deus disse para o brasileiro? Disse que ____.",
+      "pick": 1
+    },
+    {
+      "text": "Que ____ esteja com você.",
+      "pick": 1
+    },
+    {
+      "text": "A boa noticia é que não é ____. A má é que é ____.",
+      "pick": 2
+    },
+    {
+      "text": "Globo Filmes apresenta: ____ a história de ____.",
+      "pick": 2
+    },
+    {
+      "text": "Eu sempre quis ____ quando crescesse.",
+      "pick": 1
+    },
+    {
+      "text": "Eu sou um profissinal de ____.",
+      "pick": 1
+    },
+    {
+      "text": "____? Tem um app para isso.",
+      "pick": 1
+    },
+    {
+      "text": "Homem que é homem curte ____.",
+      "pick": 1
+    },
+    {
+      "text": "Não há nada pior que ser estuprado por ____.",
+      "pick": 1
+    },
+    {
+      "text": "A história conta que Portugal descobriu o Brasil mas a verdade é ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu uma vez bebi Activia e ____.",
+      "pick": 1
+    },
+    {
+      "text": "Slot quer ____.",
+      "pick": 1
+    },
+    {
+      "text": "O Paulo Coelho gostou do meu livro apesar do livro ter escrito que ____.",
+      "pick": 1
+    },
+    {
+      "text": "____ prova que Deus existe.",
+      "pick": 1
+    },
+    {
+      "text": "Faça um poema de três versos: ____. ____. ____. ",
+      "pick": 3
+    },
+    {
+      "text": "A copa de 2014 foi o mesmo que ____.",
+      "pick": 1
+    },
+    {
+      "text": "Por que não consigo dormir à noite? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Pessoas idosas tem cheiro de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Nós sempre teremos ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu não compro camisinha porque ____.",
+      "pick": 1
+    },
+    {
+      "text": "Mata ____ e mostra ____.",
+      "pick": 2
+    },
+    {
+      "text": "Saim de perto! Aquilo vai ____!",
+      "pick": 1
+    },
+    {
+      "text": "Não há nada mais triste que ____.",
+      "pick": 1
+    },
+    {
+      "text": "Mãe, ____ caiu!",
+      "pick": 1
+    },
+    {
+      "text": "Amiga, desse jeito eu não tenho como ____.",
+      "pick": 1
+    },
+    {
+      "text": "É algum crime ____?",
+      "pick": 1
+    },
+    {
+      "text": "Bebo para esquecer ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quem nunca teve ____?",
+      "pick": 1
+    },
+    {
+      "text": "____ é divertido!",
+      "pick": 1
+    },
+    {
+      "text": "O que nunca falha em deixar uma festa mais animada? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Para o meu próximo número vou tirar ____ de ____.",
+      "pick": 2
+    },
+    {
+      "text": "Papai, por que a mamãe está chorando? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Foda-se o dinheiro, eu quero ____.",
+      "pick": 1
+    },
+    {
+      "text": "Bandido bom é ____.",
+      "pick": 1
+    },
+    {
+      "text": "Troque seu velho ____ por grana, JÁ!",
+      "pick": 1
+    },
+    {
+      "text": "Sugiro que dê ____ pro seu pai.",
+      "pick": 1
+    },
+    {
+      "text": "CBF proíbe ____ por proporcionar vantagem deslear aos jogadores.",
+      "pick": 1
+    },
+    {
+      "text": "____?  Tô dentro!",
+      "pick": 1
+    },
+    {
+      "text": "Gostei de ____. Faria de novo.",
+      "pick": 1
+    },
+    {
+      "text": "____ também se come na China.",
+      "pick": 1
+    },
+    {
+      "text": "Uma vez fui ao Japão e ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu adoro o Japão porque posso ____.",
+      "pick": 1
+    },
+    {
+      "text": "Devolve o meu ____, Pedro!",
+      "pick": 1
+    },
+    {
+      "text": "Estou afim de ____ com ____.",
+      "pick": 2
+    },
+    {
+      "text": "As chamadas vieram de ____.",
+      "pick": 1
+    },
+    {
+      "text": "____ adora tomar banho de ____.",
+      "pick": 2
+    },
+    {
+      "text": "____ As mina pira, véi.",
+      "pick": 1
+    },
+    {
+      "text": "Didi Mocó ____ queria ____ antes do Mussum morrer.",
+      "pick": 2
+    },
+    {
+      "text": "Eu brochei por causa de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Mas antes de matá-lo, Sr. Bond, preciso de mostrar ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quantas pessoas precisas para ____?",
+      "pick": 1
+    },
+    {
+      "text": "A seguir, na ESPN, campeonato mundial de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu tenho um sonho, e esse sonho é ____.",
+      "pick": 1
+    },
+    {
+      "text": "E o prêmio de ____ vai para ____.",
+      "pick": 2
+    },
+    {
+      "text": "Essa sopa foi para ____.",
+      "pick": 1
+    },
+    {
+      "text": "Qual o prazer proibido do Batman? ____.",
+      "pick": 1
+    },
+    {
+      "text": "____ + ____ é perfeito.",
+      "pick": 2
+    },
+    {
+      "text": "Eu queria comprar uma PS4 mas ela custa ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu não consigo passar o Enem, e a razão é ____.",
+      "pick": 1
+    },
+    {
+      "text": "Flagrei meu filho se preparando para ____.",
+      "pick": 1
+    },
+    {
+      "text": "Em seus momentos finais Michael Jackson pensou em ____.",
+      "pick": 1
+    },
+    {
+      "text": "Não há nada mais foda que ____.",
+      "pick": 1
+    },
+    {
+      "text": "Meu mais novo esporte é ____.",
+      "pick": 1
+    },
+    {
+      "text": "Resolução da ANAC agora proíbe ____ em aeronaves.",
+      "pick": 1
+    },
+    {
+      "text": "Ele se apaixonou por alguém olhando para ____.",
+      "pick": 1
+    },
+    {
+      "text": "O que ajuda Dilma Rousseff a relaxar depois do trabalho? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Novo reality show mostram ____ fazendo ____.",
+      "pick": 2
+    },
+    {
+      "text": "Minha amiga doi estuprada por ____.",
+      "pick": 1
+    },
+    {
+      "text": "Toc, toc. Quem é? ____?",
+      "pick": 1
+    },
+    {
+      "text": "Qual foi a empresa que desenvolveu o iPhone? A ____ ou a ____?",
+      "pick": 2
+    },
+    {
+      "text": "Tropa de Elite é o melhor filme de todos os tempos porque tem ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quando for presidente, criarei o departamento de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Adoro atropelar crianças com o(a) meu(minha) ____.",
+      "pick": 1
+    },
+    {
+      "text": "Sempre quis ter sexo com ____.",
+      "pick": 1
+    },
+    {
+      "text": "Agora é hora de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quando estou no chuveiro penso em ____.",
+      "pick": 1
+    },
+    {
+      "text": "Notícia de última hora: ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu fiz ____ e apareceu um chimpanzé.",
+      "pick": 1
+    },
+    {
+      "text": "Porque é que ____ é uma carta?",
+      "pick": 1
+    },
+    {
+      "text": "Ontem encontrei ____ à venda no OLX.",
+      "pick": 1
+    },
+    {
+      "text": "O que se encontra na minha masmorra sexual? ____.",
+      "pick": 1
+    },
+    {
+      "text": "O meu estômago estava com desejos de ____.",
+      "pick": 1
+    },
+    {
+      "text": "4 em cada 5 dentistas recomendam ____.",
+      "pick": 1
+    },
+    {
+      "text": "Fico sempre espantado com ____.",
+      "pick": 1
+    },
+    {
+      "text": "O que é que o pequeno órfão cego recebeu no natal? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Este ano recebi ____ no natal.",
+      "pick": 1
+    },
+    {
+      "text": "O que faria por um KitKat? ____.",
+      "pick": 1
+    },
+    {
+      "text": "____. HA GAAAAAAAAAY.",
+      "pick": 1
+    },
+    {
+      "text": "O meu nome é ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quando fui pescar apanhei ____.",
+      "pick": 1
+    },
+    {
+      "text": "____. Sexy.",
+      "pick": 1
+    },
+    {
+      "text": "Nunca é demasiado escuro para ____.",
+      "pick": 1
+    },
+    {
+      "text": "Nunca tinha pensado em suicídio até ____.",
+      "pick": 1
+    },
+    {
+      "text": "Tudo melhor que ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quem me dera comer um ____.",
+      "pick": 1
+    },
+    {
+      "text": "Tenho medo de um dia ter ____.",
+      "pick": 1
+    },
+    {
+      "text": "Adorei beber ____.",
+      "pick": 1
+    },
+    {
+      "text": "É perigoso ir sozinho! Leva ____.",
+      "pick": 1
+    },
+    {
+      "text": "Welcome to the League of ____.",
+      "pick": 1
+    },
+    {
+      "text": "Booooas pessoal daaqui quem fala é o ____.",
+      "pick": 1
+    },
+    {
+      "text": "Todos os anos, na terceira terça de Agosto, celebro ____.",
+      "pick": 1
+    },
+    {
+      "text": "Um estudo científico recente provou que ____ pode causar gravidez.",
+      "pick": 1
+    },
+    {
+      "text": "O meu amigo foi violado por ____.",
+      "pick": 1
+    },
+    {
+      "text": "No início, Deus criou os céus e ____.",
+      "pick": 1
+    },
+    {
+      "text": "Devia haver um vídeo jogo sobre ____.",
+      "pick": 1
+    },
+    {
+      "text": "Hoje é um bom dia para ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu digo sempre que ____ faz a melhor prenda.",
+      "pick": 1
+    },
+    {
+      "text": "____? ILLUMINATI!",
+      "pick": 1
+    },
+    {
+      "text": "Tem a ver com ____!",
+      "pick": 1
+    },
+    {
+      "text": "Eu costumava ser ____ como tu, depois levei com uma seta no joelho.",
+      "pick": 1
+    },
+    {
+      "text": "A minha pequena irmã não pode ser ____!",
+      "pick": 1
+    },
+    {
+      "text": "Por favor senhor, estou pobre e doente e ____!",
+      "pick": 1
+    },
+    {
+      "text": "O mundo está a acabar, e é tudo devido a ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu agora identifico o meu género como ____.",
+      "pick": 1
+    },
+    {
+      "text": "A wild ____ appears!",
+      "pick": 1
+    },
+    {
+      "text": "Imagina um mundo cheio de ____, ____, e de ____. Seria o melhor mundo.",
+      "pick": 3
+    },
+    {
+      "text": "Que som é aquele? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Olá, o meu nome é ____.",
+      "pick": 1
+    },
+    {
+      "text": "Agora tenho de me masturbar para ____!",
+      "pick": 1
+    },
+    {
+      "text": "O que fica melhor com a idade? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Qual o meu super poder? ____.",
+      "pick": 1
+    },
+    {
+      "text": "____ + ____ = ____.",
+      "pick": 3
+    },
+    {
+      "text": "Próximo livro da J.K: Rowling: Harry Potter e a Câmara dos ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu bebo para esquecer ____.",
+      "pick": 1
+    },
+    {
+      "text": "____. É assim que quero morrer.",
+      "pick": 1
+    },
+    {
+      "text": "Sempre quis fazer sexo com ____.",
+      "pick": 1
+    },
+    {
+      "text": "Morte por ____.",
+      "pick": 1
+    },
+    {
+      "text": "____ é o melhor lubrificante.",
+      "pick": 1
+    },
+    {
+      "text": "Vendi a minha alma por ____.",
+      "pick": 1
+    },
+    {
+      "text": "Qual é a password? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Não tenho um preservativo, mas tenho ____.",
+      "pick": 1
+    },
+    {
+      "text": "Diz a lenda: se disseres ____ três vezes, ____ vai aparecer.",
+      "pick": 2
+    },
+    {
+      "text": "Estou coberto de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Cartas contra ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quero ____ contigo.",
+      "pick": 1
+    },
+    {
+      "text": "Foda-se, esqueci-me de ____ outra vez.",
+      "pick": 1
+    },
+    {
+      "text": "E tudo mudou quando a/o ____ atacou!",
+      "pick": 1
+    },
+    {
+      "text": "____ é pior que ____.",
+      "pick": 2
+    },
+    {
+      "text": "Jesus subiu ao céu e disse ____.",
+      "pick": 1
+    },
+    {
+      "text": "Qual o próximo super-herói? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu como ____ no café da manhã. Tem gosto de frango.",
+      "pick": 1
+    },
+    {
+      "text": "____ é lindo como ____.",
+      "pick": 2
+    },
+    {
+      "text": "50 tons de ____.",
+      "pick": 1
+    },
+    {
+      "text": "____. Véi, na boa.",
+      "pick": 1
+    },
+    {
+      "text": "Ontem eu vi a Anitta no ____.",
+      "pick": 1
+    },
+    {
+      "text": "Estou louco para ____.",
+      "pick": 1
+    },
+    {
+      "text": "Racismo é bom para ____.",
+      "pick": 1
+    },
+    {
+      "text": "O que Vin Diesel teve no jantar? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Comprei um PS2 mas tive que dar ____ para conseguir comprar uma.",
+      "pick": 1
+    },
+    {
+      "text": "Não sabia que ____ era tão bonito.",
+      "pick": 1
+    },
+    {
+      "text": "CBF proíbe ____ por proporcionar vantagem desleal aos jogadores.",
+      "pick": 1
+    },
+    {
+      "text": "A Copa de 2014 foi uma ____.",
+      "pick": 1
+    },
+    {
+      "text": "Dadinho é o caralho. Meu nome agora é ____, porra!",
+      "pick": 1
+    },
+    {
+      "text": "Eu tentei tirar uma foto com a Xuxa mas não deu porque ____ tava lá.",
+      "pick": 1
+    },
+    {
+      "text": "A minha mulher é uma puta porque ela não me fez ____.",
+      "pick": 1
+    },
+    {
+      "text": "Abri uma loja para vender ____.",
+      "pick": 1
+    },
+    {
+      "text": "Um dia vou ficar rico com este simples truque de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Tentei roubar dinheiro mas o Super ____ apareceu e bateu em mim.",
+      "pick": 1
+    },
+    {
+      "text": "Lula é inocente porque ____.",
+      "pick": 1
+    },
+    {
+      "text": "Não sei nadar mas não é problema porque tenho um ____.",
+      "pick": 1
+    },
+    {
+      "text": "Descobri que o Skype também serve para ____.",
+      "pick": 1
+    },
+    {
+      "text": "Droga! Estou cercado de ____!",
+      "pick": 1
+    },
+    {
+      "text": "Homem que é homem não vai a ____.",
+      "pick": 1
+    },
+    {
+      "text": "Você me pediu hamburguer. Eu te trouxe ____.",
+      "pick": 1
+    },
+    {
+      "text": "As nudes do ____.",
+      "pick": 1
+    },
+    {
+      "text": "Olha este epokémon que peguei! É o ____!",
+      "pick": 1
+    },
+    {
+      "text": "Quero agradecer ao meu amigo ____ por ____.",
+      "pick": 2
+    },
+    {
+      "text": "Quem me dera ter aqui um ____.",
+      "pick": 1
+    },
+    {
+      "text": "____ e ____: combinação explosiva.",
+      "pick": 2
+    },
+    {
+      "text": "Nova moda da nação: ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quando penso em ____, penso sempre em ____.",
+      "pick": 2
+    },
+    {
+      "text": "A nossa relação acabou porque ____.",
+      "pick": 1
+    },
+    {
+      "text": "Um novo estudo revolucionário provou que os ratos são capazes de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eras capaz de piratear um ____?",
+      "pick": 1
+    },
+    {
+      "text": "Dinheiro não compra amor, mas compra ____.",
+      "pick": 1
+    },
+    {
+      "text": "No 8º dia, o Senhor criou ____.",
+      "pick": 1
+    },
+    {
+      "text": "Qual o mais crocante? ____ ou ____?",
+      "pick": 2
+    },
+    {
+      "text": "Que som foi aquele? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quem participou na orgia do vizinho? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Ela está um pouco doente. Acho que tem ____.",
+      "pick": 1
+    },
+    {
+      "text": "____ devia de ser ilegal.",
+      "pick": 1
+    },
+    {
+      "text": "____ é uma boa ideia para um excelente filme de família.",
+      "pick": 1
+    },
+    {
+      "text": "____ nunca fez algo de errado.",
+      "pick": 1
+    },
+    {
+      "text": "Esses dois me fazem lembrar ____.",
+      "pick": 1
+    },
+    {
+      "text": "O que é que garante uma noite na cama com alguém? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Já a seguir, na SporTV: o Torneio Mundial de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Odeio ____.",
+      "pick": 1
+    },
+    {
+      "text": "____? É uma armadilha!",
+      "pick": 1
+    },
+    {
+      "text": "Para sermos melhores pessoas, devemos fazer ____.",
+      "pick": 1
+    },
+    {
+      "text": "Quando eu crescer quero ser ____.",
+      "pick": 1
+    },
+    {
+      "text": "Já não faço ____ à anos.",
+      "pick": 1
+    },
+    {
+      "text": "Vou pedir ao Papai Noel ____.",
+      "pick": 1
+    },
+    {
+      "text": "O meu maior sonho é ____.",
+      "pick": 1
+    },
+    {
+      "text": "A grande novidade do Iphone 8 é ____.",
+      "pick": 1
+    },
+    {
+      "text": "Durante sexo, gosto de pensar em ____.",
+      "pick": 1
+    },
+    {
+      "text": "Aquele que controla ____ controla o mundo.",
+      "pick": 1
+    },
+    {
+      "text": "Ciência nunca vai explicar ____.",
+      "pick": 1
+    },
+    {
+      "text": "O que é que parou a orgia? ____.",
+      "pick": 1
+    },
+    {
+      "text": "Eu sempre dependi de ____.",
+      "pick": 1
+    },
+    {
+      "text": "Não sou capaz de sair de casa sem ____.",
+      "pick": 1
+    },
+    {
+      "text": "Armas não matam pessoas. ____, sim.",
+      "pick": 1
+    },
+    {
+      "text": "Escovo meus dentes com ____.",
+      "pick": 1
+    },
+    {
+      "text": "O familiar sabor a ____.",
+      "pick": 1
+    },
+    {
+      "text": "Idosos têm cheiro de ________.",
+      "pick": 1
+    },
+    {
+      "text": "A minha droga favorita é ______,",
+      "pick": 1
+    },
+    {
+      "text": "Fui a Argentina fazer ______.",
+      "pick": 1
+    },
+    {
+      "text": "Uma vez fui ao Rio de Janeiro tentar ______ mas fiquei com _____.",
+      "pick": 2
+    },
+    {
+      "text": "O Papai Noel este ano vai me dar ______ e um _______.",
+      "pick": 2
+    },
+    {
+      "text": "Eu tentei fazer uma castelo de ______ mas caiu.",
+      "pick": 1
+    },
+    {
+      "text": "Adoro ver ______.",
+      "pick": 1
+    },
+    {
+      "text": "Que cheiro é este? _______.",
+      "pick": 1
+    },
+    {
+      "text": "Eu já enfiei um ______ pelo meu ______ e saiu ______.",
+      "pick": 3
+    },
+    {
+      "text": "Jair ________.",
+      "pick": 1
+    },
+    {
+      "text": "Vou defender a minha casa com um ________.",
+      "pick": 1
+    },
+    {
+      "text": "Os homens que vivem em São Paulo são uns _______.",
+      "pick": 1
+    },
+    {
+      "text": "A minha namorada uma vez foi a São Paulo e ________.",
+      "pick": 1
+    },
+    {
+      "text": "Tenho uma cabra que grita ________.",
+      "pick": 1
+    },
+    {
+      "text": "Homens brancos gays são ________, gosto muito.",
+      "pick": 1
+    },
+    {
+      "text": "Uma vez num concerto da Anitta eu disse _______ só para ter atenção dela.",
+      "pick": 1
+    },
+    {
+      "text": "Já a seguir na Globo ________.",
+      "pick": 1
+    },
+    {
+      "text": "Funk é vida, mas vinda de funkeiro é _________.",
+      "pick": 1
+    },
+    {
+      "text": "Ser burro o suficiente para pensar que ________.",
+      "pick": 1
+    },
+    {
+      "text": "NOSSSAA! É tão grande a sua ______, quase que não cabe no meu ______.",
+      "pick": 2
+    },
+    {
+      "text": "O pior de ser vizinho de um argentino é ________ mas de resto é tudo legal.",
+      "pick": 1
+    },
+    {
+      "text": "Os youtubers deviam experimentar ________.",
+      "pick": 1
+    },
+    {
+      "text": "Explicando ao mundo o que é um meme usando um _______.",
+      "pick": 1
+    },
+    {
+      "text": "Na segunda feira eu adoro _______.",
+      "pick": 1
+    },
+    {
+      "text": "So há uma coisa pior que incesto e isso é ______.",
+      "pick": 1
+    },
+    {
+      "text": "Adoro um ______ duro e suado.",
+      "pick": 1
+    },
+    {
+      "text": "Quero transar com ______.",
+      "pick": 1
+    },
+    {
+      "text": "Qual é o meu poder secreto? ______.",
+      "pick": 1
+    },
+    {
+      "text": "Pessoas brancas gostam de ______.",
+      "pick": 1
+    },
+    {
+      "text": "Guerra! Para que serve? ________.",
+      "pick": 1
+    },
+    {
+      "text": "Mãe, tenho fome, quero comer um ______.",
+      "pick": 1
+    },
+    {
+      "text": "Fui para a praia ver ______.",
+      "pick": 1
+    },
+    {
+      "text": "Uma vez comprei droga mas na verdade era _______.",
+      "pick": 1
+    },
+    {
+      "text": "Eu queria ser ________ mas o meu pai não deixou.",
+      "pick": 1
+    }
+  ],
+  "whiteCards": [
+    "Diarreia.",
+    "Violação surpresa.",
+    "Comer uma banana.",
+    "Gonorreia.",
+    "Um bebé morto.",
+    "Disparar palitos através do pénis.",
+    "Cometer genocídio.",
+    "A conta do gás do Hitler.",
+    "Sexo.",
+    "Pornografia infantil.",
+    "Merda.",
+    "Mijo.",
+    "Uma vagina com dentes.",
+    "Queijo derretido.",
+    "Ser flagrado com um rapaz de 9 anos.",
+    "Pedófilo.",
+    "Pornografia leve.",
+    "Um gordo que dorme dentro da casa de banho do McDonalds.",
+    "Memes grelhados.",
+    "Memes.",
+    "Memes portugueses.",
+    "Depilar as bolas.",
+    "Esperma.",
+    "#Hashtag.",
+    "Porno de ovelhas.",
+    "Allahu Akbar.",
+    "Um longo, brilhante, grosso pénis.",
+    "O Holocausto.",
+    "Darude Sandstorm.",
+    "Harambe.",
+    "Osama Bin Laden.",
+    "Vladimir Putin.",
+    "Comunistas.",
+    "2 girls 1 cup.",
+    "Aliens.",
+    "Donald Trump.",
+    "Barack Obama.",
+    "Chuck Norris.",
+    "Viver na cave dos teus avós, ver anime e ser obeso.",
+    "Nigga.",
+    "Violação consensual.",
+    "Nada.",
+    "Vegetarianos.",
+    "36 horas de masturbação intensa.",
+    "Agenda feminista.",
+    "Dividir por 0.",
+    "Ébola.",
+    "Correr peladão pela casa.",
+    "Os KKK.",
+    "Fantasmas.",
+    "Um tumor cerebral.",
+    "Um saco de feijões mágicos.",
+    "A minha alma.",
+    "Amputados.",
+    "A minha vagina.",
+    "Silêncio.",
+    "O Big Bang.",
+    "Darth Vader.",
+    "Diarreia que nunca acaba.",
+    "Um macaco fumando um cigarro.",
+    "Kanye West.",
+    "Fogo amigável.",
+    "Agricultura.",
+    "Gandhi.",
+    "Carne de cavalo.",
+    "Ciência.",
+    "Paz mundial.",
+    "A minha coleção de brinquedos sexuais topo de gama.",
+    "Deus.",
+    "Os gays.",
+    "Masturbação.",
+    "RoboCop.",
+    "Injeções hormonais.",
+    "Ser rico.",
+    "Incesto.",
+    "A minha ex-mulher.",
+    "Nicolas Cage.",
+    "Tensão sexual.",
+    "Os terroristas.",
+    "Puberdade.",
+    "Esperança.",
+    "Um cavalo pequeno.",
+    "Fazer a coisa certa.",
+    "Trabalhos.",
+    "Cuidados hospitalares.",
+    "Schwarzenegger.",
+    "A Biblia.",
+    "Japoneses velhos.",
+    "Não usar calças.",
+    "A minha vida sexual.",
+    "Netflix.",
+    "Voz do Morgan Freeman.",
+    "Pessoas brancas.",
+    "Justin Bieber.",
+    "Uma cara feia.",
+    "Testículos.",
+    "Porno de tentáculos.",
+    "Sonhos molhados.",
+    "O Sangue de Cristo.",
+    "Seleção natural.",
+    "Emoções.",
+    "72 virgens.",
+    "Os meus genitais.",
+    "Pessoas pobres.",
+    "Pessoas castanhas.",
+    "Pessoas pretas.",
+    "Pedófilos.",
+    "Uma metralhadora.",
+    "Explosões.",
+    "Tom Cruise.",
+    "Orgasmo feminino.",
+    "Abuso de crianças.",
+    "Brutalidade policial.",
+    "O coração de uma criança.",
+    "Canibalismo.",
+    "Racismo.",
+    "Nazis.",
+    "Cheiro a velho.",
+    "Ser gordo e estúpido.",
+    "Uma explosão nuclear.",
+    "Crianças africanas.",
+    "O Papa.",
+    "Baixas civis.",
+    "Estar pegando fogo.",
+    "Bebés mortos.",
+    "Orfão.",
+    "Kim Jong Un.",
+    "Esquecer de apagar o histórico da internet.",
+    "Dragon Ball.",
+    "Holocausto: O musical.",
+    "Usar supercola para evitar violação.",
+    "Masturbar na casa de banho do museu do Holocausto.",
+    "Duelar pela internet.",
+    "Vagina.",
+    "Levar com as bolas no queixo.",
+    "Velhos com bolor.",
+    "Esperma do bom.",
+    "Linux Caixa Mágica.",
+    "A história de um filme do Michael Bay.",
+    "O estilo de vida homossexual.",
+    "Swag.",
+    "Um homem no clímax.",
+    "Um solo de saxofone.",
+    "Tartarugas de assalto com respiração ácida.",
+    "Forças negras e misteriosas fora do nosso controlo.",
+    "Dar à luz o AntiCristo.",
+    "Mijo sexual.",
+    "Bataclan.",
+    "ISIS.",
+    "Nokia.",
+    "Apple.",
+    "Macs.",
+    "Windows XP.",
+    "Crimes.",
+    "Favelas.",
+    "PM do Rio.",
+    "Petralhas.",
+    "Tropa de Elite.",
+    "Roubar do povo.",
+    "Não chegar a tempo ao Enem e ficar famoso no youtube.",
+    "A minha vida.",
+    "Rins.",
+    "Beber Activia e não cagar.",
+    "Masturbar a fidget spinners.",
+    "A minha namorada.",
+    "Os meus olhos.",
+    "Eu queria que o Brasil fosse de Portugal para participar na Eurovisão.",
+    "Restos de esperma.",
+    "Assaltar um banco nos EUA.",
+    "Pênis.",
+    "Fofão.",
+    "Bruna Surfistinha.",
+    "Cheirar macacos.",
+    "Coito interrmpido.",
+    "Um virjão flatulento.",
+    "Corrimento.",
+    "Beber o vômito de uma cachorro.",
+    "Bater na mãe.",
+    "Morre diabo!.",
+    "Ver uma briga com drag queens.",
+    "Judeus.",
+    "Baleia Azul.",
+    "Gorila.",
+    "Povos indígenas do Brasil.",
+    "Andar com merda na boca.",
+    "Por a boca numa granada que vai explodir ao mesmo tempo que vejo TV Globo.",
+    "Ter sexo no Sítio do Picapau Amarelo..",
+    "Caguei nela.",
+    "Memes brasileiros.",
+    "Pênis cortado.",
+    "Fumar.",
+    "Batman.",
+    "Depender do SUS.",
+    "Hitler é seu namorado.",
+    "Explodir.",
+    "Estuprar.",
+    "Roubar cuecas de garotas de 12 anos.",
+    "Faca no cu.",
+    "Rir de Zorra Total.",
+    "O Poderoso Chefão.",
+    "Não tenho orgão.",
+    "Gays.",
+    "Youtube.",
+    "Nintendo.",
+    "Pirata.",
+    "É muito grande.",
+    "Anime.",
+    "Dedé Santana.",
+    "Mijar no sofá para marcar território.",
+    "50 Milhões de brasileiros me amam..",
+    "Carne de humano.",
+    "Sentimetos.",
+    "Flores.",
+    "Memes sem piada.",
+    "Nomes dos filmes no Brasil.",
+    "Michel Teló.",
+    "Camisinha.",
+    "Estuprar e saquear.",
+    "Assistir Cartoon Network pelado(a).",
+    "Mulheres.",
+    "Crianças.",
+    "Doenças.",
+    "Nazi.",
+    "Espanha.",
+    "7 de setembro de 1822.",
+    "Europa.",
+    "EUA.",
+    "Muro do Trump.",
+    "Namorada.",
+    "Policia.",
+    "Tiro.",
+    "Arma.",
+    "Cabeça.",
+    "Sangue.",
+    "4chan.",
+    "Foder.",
+    "Rico.",
+    "Pobre.",
+    "Gordos mortos.",
+    "Holocausto .",
+    "Falso.",
+    "Verdadeiro.",
+    "Moedas.",
+    "Putinha.",
+    "Virgem.",
+    "Ivete Sangalo.",
+    "Vida.",
+    "Corinthians.",
+    "Flamengo.",
+    "São Paulo.",
+    "Neymar.",
+    "Ronaldo.",
+    "Copa de 2014.",
+    "Palmeiras.",
+    "Sorte.",
+    "Cruzeiro.",
+    "Azar.",
+    "Hexa.",
+    "Messi.",
+    "Botafogo.",
+    "Grêmio.",
+    "Atlético Mineiro.",
+    "Mulçumanos.",
+    "Dinheiro na cueca.",
+    "Paulo Coelho.",
+    "A Terra é plana.",
+    "Cotas raciais.",
+    "Austismo.",
+    "Pila.",
+    "Com Activia não Caguei.",
+    "Putin.",
+    "Cu sangrando.",
+    "Marcelo Augusto.",
+    "fazer amor pelo bumbum.",
+    "Pagar mico em público.",
+    "Ladrão de vadias.",
+    "Necrofilia.",
+    "Limpar a bunfa com papel crepom.",
+    "Nudez.",
+    "Leis.",
+    "Habbo.",
+    "Hora de aventura.",
+    "Sexo oral com .",
+    "Reais.",
+    "Políticos brasileiros.",
+    "Alexandre Frota.",
+    "Argentinos.",
+    "Meleca de nariz.",
+    "Tentar resolver as coisas fazendo memes.",
+    "Latinos.",
+    "Trump.",
+    "Passar o rodo.",
+    "Mulher.",
+    "Argentina.",
+    "Penta MUNDIAL!.",
+    "Scolari.",
+    "HUE HUE HUE BR.",
+    "Tibia.",
+    "Sol.",
+    "Dilma.",
+    "Bola.",
+    "Xingar a tua mãe.",
+    "Taca-le pau.",
+    "Roubar cachaça de mendigo.",
+    "AXE.",
+    "Teta de vidro.",
+    "Treta.",
+    "Uma boa cheirada.",
+    "Capitão Planeta.",
+    "Pai de família.",
+    "Buffet livre.",
+    "Smurfs mortos.",
+    "Gende fedida.",
+    "Jogar strip roleta russa.",
+    "Dar uns amassos.",
+    "Chupar o cu de um pombo.",
+    "Moradores de rua.",
+    "Separar o Mar Vermelho.",
+    "Igreja Universal.",
+    "Como aumentar o tamanho do pênis.",
+    "Xuxa.",
+    "Bicha muda.",
+    "Uma agenda homossexual.",
+    "Jeitinho brasileiro.",
+    "Vestir uma blusa feita de cabelos humanos virgens.",
+    "Caralhos voadores.",
+    "Pirulitos gigantes.",
+    "Motosserras.",
+    "Dor anal.",
+    "Rei Pelé.",
+    "Xingar a mãe da namorada",
+    "Se ta na internet é verdade.",
+    "Suzane Von Richthofen.",
+    "Uma morte lenta e dolorosa.",
+    "Culpa do PT.",
+    "Bater com gato morto e só parar quando ele miar.",
+    "The Voice Brasil.",
+    "Rede Globo.",
+    "Tentar ir para Portugal para fingir ser rico.",
+    "Comer terra.",
+    "Alemanha.",
+    "Transar com uma cabrita.",
+    "Descobrir que estupro não é um nome de um bolo.",
+    "Trabalho honesto é no governo.",
+    "Merda, mas muita Merda.",
+    "Sexo em família.",
+    "Narcos.",
+    "Wagner Moura.",
+    "Sexo, drogas e Copa.",
+    "Roubar aos pobres e dar para os ricos.",
+    "Uma merda mole no canto.",
+    "Inês Brasil.",
+    "Praias.",
+    "Indios.",
+    "Funk.",
+    "Bater na mulher porque ela não tem pau.",
+    "Monica.",
+    "Participante do BBB.",
+    "Sair à rua e não levar um tiro.",
+    "Levar um tiro.",
+    "Viver no Norte.",
+    "Primeira Guerra de memes.",
+    "HUE HUE HUE.",
+    "Ficar famoso no youtube com minecraft.",
+    "A enorme quantidade de brasileiros no japão.",
+    "Sexo Oral.",
+    "CBF.",
+    "Meu pau.",
+    "Buffet de camarão livre por R$ 4,99",
+    "Lamber a cabeça de um rato.",
+    "Celso Portioli.",
+    "Axé Music.",
+    "Coroinhas.",
+    "Giovana.",
+    "Lágrimas de crianças.",
+    "Argentino.",
+    "Seu animal imundo.",
+    "Miriam vende Mary Kay.",
+    "Para nossa alegria.",
+    "Seiya de Pégaso.",
+    "Cinco reais.",
+    "Rolezeira. ",
+    "Gritar o nome de seu gato na hora da transa.",
+    "Mais ricos que um Grego.",
+    "Cheirar pus de macaco.",
+    "Beliscar azulejo.",
+    "Perereca suicida. ",
+    "Xingar a sogra.",
+    "Funk proibidão.",
+    "Boneca inflável.",
+    "Minha vida sexual.",
+    "Peidar no elevador. ",
+    "Tatuar um pênis nas costas.",
+    "Sair mijando pelo cu.",
+    "Morte cerebral pós-sexo.",
+    "Arroz.",
+    "Sapos gays.",
+    "Uma Fleshlight.",
+    "Humor negro.",
+    "Taxistas.",
+    "Uma porta.",
+    "Testemunha de Jeová.",
+    "Sabor refrescante da Coca-Cola.",
+    "Um amante latino.",
+    "O gigantesco par de bolas do Papai Noel.",
+    "Sonhos eróticos com o Papa Francisco.",
+    "O apocalipse.",
+    "Problemas com o pai durante a infância.",
+    "Feijoada.",
+    "Queijo quente.",
+    "Gravidez na adolescência.",
+    "Roubar doces a uma criança.",
+    "Masturbação feminina.",
+    "Os meus demónios interiores.",
+    "Judeu com cabelo afro.",
+    "Fungos.",
+    "Lepra.",
+    "Seppuku.",
+    "Autocanibalismo.",
+    "Uma surpresa desagradável.",
+    "Ensinar um robô a amar.",
+    "Um raio da morte.",
+    "Concursos de beleza para crianças.",
+    "Repressão.",
+    "Aquecimento global.",
+    "Amigos que comem meu lanche todo.",
+    "Carne humana.",
+    "Piercings genitais.",
+    "Um homem maléfico com roupas maléficas.",
+    "Gandalf.",
+    "Dançar com uma vassoura.",
+    "Hipsters.",
+    "Guerreiros sociais.",
+    "Ser raptado pelo Peter Pan.",
+    "Boa gramática.",
+    "Humilhação sexual.",
+    "O ouro que Portugal roubou.",
+    "Um kit de vasectomia caseira.",
+    "Declarar uma jihad.",
+    "Assobiar nos Jogos Paraolímpicos.",
+    "Chicotear um escravo desobediente.",
+    "Vibrador de próstata.",
+    "O vibrador da minha mãe.",
+    "Tomar banho com tostadeira.",
+    "Violar um cego para ele não saber quem foi.",
+    "Comer bebés com microcefalia.",
+    "Porno de anões.",
+    "Irritar um fã de anime gordo.",
+    "Ressaca de corote no busão das 6 da manhã",
+    "Fazer sinal pro ônibus e ele passar direto",
+    "O gato do vizinho miando como se fosse um demônio",
+    "Pedir fiado na mercearia e sair devendo pro resto da vida",
+    "Ver o crush postando com outro e fingir que não doeu",
+    "Trocar o arroz por farofa e chamar de gourmet",
+    "Cair no golpe do Pix do motoboy",
+    "Jogar Free Fire no 3G da TIM",
+    "Levar 7x1 e ainda defender o técnico",
+    "Ser assaltado e pedir de volta o chip",
+    "O vizinho ouvindo sertanejo às 4 da manhã",
+    "A avó curando gripe com Vick e benção",
+    "O grupo da família no WhatsApp em época de eleição",
+    "Tomar banho de canequinha porque acabou a água",
+    "Receber nudes e a mãe abrir a notificação",
+    "Tomar café com pão amanhecido e fingir que é brunch",
+    "Esquecer o feijão no fogo e botar a culpa no Bolsonaro",
+    "Comer coxinha com suco de saquinho na fila do SUS",
+    "Votar errado e reclamar pelos próximos quatro anos",
+    "Ser chamado de comunista por usar calça vermelha",
+    "Ficar preso ouvindo Alok remixado com forró",
+    "Passar a vida inteira tentando cancelar a NET",
+    "Comprar cigarro e desaparecer por 15 anos",
+    "Dormir no Enem",
+    "Dar like na foto do ex sem querer",
+    "Comprar coisa na Shopee e esquecer que comprou",
+    "Ser atropelado por uma bicicleta elétrica",
+    "Achar um dente na feijoada",
+    "Colocar o nome do filho de Enzo Gabriel",
+    "Ouvir 'o boleto venceu' como ameaça pessoal",
+    "Usar óleo de cozinha velho pra fritar batata",
+    "Fingir que entende política depois de assistir um podcast",
+    "Fazer jejum intermitente por falta de comida",
+    "Ser seguido por um pombo na rodoviária",
+    "Namorar à distância e confiar",
+    "Encher o prato no rodízio e não aguentar comer metade",
+    "Dizer que vai fazer o TCC esse fim de semana",
+    "Brigar por herança antes do velório",
+    "Achar que R$ 200 é muito dinheiro",
+    "Colocar cloro na piscina de plástico da laje",
+    "Tomar banho com balde no quintal",
+    "Colocar o celular na geladeira pra esfriar",
+    "Falar que vai no mercado e voltar 3 horas depois",
+    "Tomar água da chuva achando que purifica a alma",
+    "Emprestar dinheiro pra nunca mais ver nem a pessoa",
+    "Fazer churrasco com pão, ovo e suco Tang",
+    "Ser bloqueado pelo padre no Instagram",
+    "Chorar ao som de Pablo do Arrocha",
+    "Ressaca de corote no busão",
+    "Feijão queimado no fundo da panela",
+    "O Wi-Fi do vizinho com senha",
+    "Ficar sem 4G no rolê",
+    "O crush visualizou e não respondeu",
+    "O motoboy errou o endereço",
+    "Pão com margarina e café ralo",
+    "Chorar no banho com chuveiro frio",
+    "Barata voadora na cozinha",
+    "O boleto vencendo amanhã",
+    "O Pix que nunca caiu",
+    "A mãe gritando do portão",
+    "Tomar banho de caneca",
+    "Dar tchau e ir pro lado errado",
+    "Vizinho com som alto no domingo",
+    "A vó passando Vick no peito",
+    "Assistir Enem e não entender nada",
+    "Aceitar bala de desconhecido",
+    "O ônibus quebrado no calor",
+    "Ficar sem luz e sem ventilador",
+    "O feirante gritando no seu ouvido",
+    "Chinelo virado da mãe",
+    "Brigar por herança no velório",
+    "Comprar fiado na vendinha",
+    "Comer arroz puro e fingir ser fitness",
+    "Golpe do Pix do motoboy",
+    "Reclamar e votar igual todo ano",
+    "O leite que ferveu e subiu",
+    "Passar vergonha no karaokê",
+    "Arroz com ketchup no almoço",
+    "Fingir que entende de política",
+    "O fone que só funciona de um lado",
+    "Rir no velório sem querer",
+    "Celular caindo na privada",
+    "Tomar chuva sem guarda-chuva",
+    "Memes no grupo da família",
+    "Peidar e culpar o cachorro",
+    "Achar dinheiro no bolso",
+    "Curtir foto antiga por acidente",
+    "A barata que some do nada",
+    "Comer coxinha fria do bar",
+    "Mandar áudio errado no grupo",
+    "O zap da tia doida",
+    "Ver o ex com outra no shopping",
+    "O pão dormido do café",
+    "Jogar LOL e xingar a mãe do time",
+    "O crush sumido no final de semana",
+    "Se perder no centro da cidade",
+    "Prometer dieta e pedir pizza",
+    "Usar o mesmo copo o dia todo",
+    "Petistas",
+    "Coleiras",
+    "Pornô em 480p",
+    "Jardel",
+    "Sacolé",
+    "Separatista",
+    "Nudez frontal",
+    "Chamego",
+    "Mentir",
+    "Rafinha Bastos",
+    "Bolsonaro",
+    "Puberdade feminina",
+    "Pai solteiro",
+    "Uma fossa com todos os seus sonhos",
+    "Uma armadilha",
+    "POR APENAS 39R$!!",
+    "Orgia com o papa",
+    "Flanelinhas",
+    "Mugir",
+    "Mamilos grandes",
+    "Dilmãe",
+    "Cerveja muito quente",
+    "É uma cilada Bino",
+    "Queijo frio",
+    "Urofilia",
+    "DOTA 2",
+    "Foi Chupar um bode",
+    "Areia suja",
+    "Médicos cubanos",
+    "Um Anel para todos governar",
+    "Governo de homens lagartos",
+    "Ruas de São Paulo",
+    "Verde e Amarelo",
+    "3 Bandeiras do Brasil",
+    "Uma cilada perfeita",
+    "Comeu feijoada brasileira",
+    "Cagou a perna",
+    "Fodeu a Irmã",
+    "Nascer funkeiro ",
+    "Terra plana",
+    "Bananas com sal",
+    "Invadir Argentina",
+    "Cheirar a pila mal lavada",
+    "Comer sopa sem colher",
+    "Falar legal a cada fim de uma frase",
+    "Sambar durante 10 dias seguidos",
+    "Ronaldinho ",
+    "Salgadinhos",
+    "Canarinho Pistola",
+    "Vin Diesel apaixonado por uma jornalista",
+    "Atrasados do ENEM",
+    "Gritar alto Sai Hétero",
+    "Recuperar o Ouro",
+    "Por Brancos a trabalhar num campo de trabalhos forçados",
+    "Comprar um Iphone brasileiro",
+    "Participar na primeira guerra de memes e ficar no lado de Portugal",
+    "Ir a Lisboa e beber água",
+    "Esmegma",
+    "Um galão de lubrificante",
+    "Negões gostosos",
+    "Deixar o zíper aberto",
+    "Ser estuprado pelo cão",
+    "Pintos Brancos",
+    "Penetração tripla",
+    "Minha irmã gostosa",
+    "Masturbar mendigo com as duas mãos",
+    "Ejaculação longa",
+    "O pau do trans é maior que o meu",
+    "Filmar o sexo entre dois cavalos",
+    "Ir para rua e beijar todo o homem que tiver pinto pequeno",
+    "Sexo entre brancos ",
+    "A agenda heterosexual",
+    "Masturbar usando lagrimas de crianças como lubrificante",
+    "Trepar",
+    "Masturbar melhor amigo e dizer que era uma aposta",
+    "Buceta com cheiro a pinto",
+    "Kung fu",
+    "Usar bing em vez do google",
+    "Amostras grátis pagas",
+    "Engravidar da prima",
+    "Bandidos",
+    "Jornalismo ",
+    "Catarro",
+    "Braziu",
+    "Lesmas",
+    "Engolir areia"
+  ]
+}

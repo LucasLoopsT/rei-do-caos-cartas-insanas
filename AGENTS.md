@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Game rules live in pure `src/lib/game/engine.ts` (tested in src/test/engine.test.ts); server functions only load/save. Why: one authoritative, testable rule set.
+- Room state is one JSON row in `rooms` (service role only, holds private hands); clients get a per-player sanitized view via `getView`. Why: hands and answer authors must never reach other clients.
+- Writes use optimistic concurrency on `rooms.version` with retries. Why: simultaneous actions must not overwrite each other.
+- Live updates: `room_pings` (public, version only) via realtime + 4s polling heartbeat; timers advance lazily in `tick` on every request. Why: no background workers on this stack.
+- Decks: every JSON in `src/decks/` is auto-registered (same format as the original); card ids are `deckId|b|i` / `deckId|w|i`. Why: adding a deck needs no logic change. Deck JSON is imported only server-side.
