@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
 import type { GameView, PublicPlayer } from "@/lib/game/types";
+import { roomShareUrl } from "@/lib/game-api";
 
 export function leaderId(v: GameView): string | null {
   const top = Math.max(0, ...v.players.map((p) => p.score));
@@ -16,7 +17,7 @@ export function leaderId(v: GameView): string | null {
 }
 
 function share(code: string) {
-  const url = `${window.location.origin}/sala/${code}`;
+  const url = roomShareUrl(window.location.origin, code);
   if (navigator.share) navigator.share({ title: "Rei do Caos", text: `Bora jogar Rei do Caos! Código: ${code}`, url }).catch(() => {});
   else { navigator.clipboard.writeText(url); toast.success("Link copiado!"); }
 }

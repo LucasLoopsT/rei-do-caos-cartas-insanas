@@ -1,5 +1,18 @@
 # Rei Do Caos Cartas Insanas
 
+## Publicação: GitHub Pages + Lovable Cloud
+
+O GitHub Pages hospeda somente a interface estática. As salas, regras e mãos privadas são controladas pelo serviço publicado pela Lovable, usando o Lovable Cloud. Nenhuma chave privada deve ser adicionada ao GitHub ou ao navegador.
+
+1. Publique este projeto pela Lovable em `https://rei-do-caos-cartas-insanas.lovable.app`, com acesso público para os jogadores.
+2. O serviço fica em `/rei-do-caos-cartas-insanas/api/public/game`. O site no GitHub Pages o acessa automaticamente, sem configuração de segredos.
+3. Execute novamente o workflow do GitHub Actions. Ele verifica se o serviço está disponível antes de publicar `.output/public`.
+4. Abra `https://lucasloopst.github.io/rei-do-caos-cartas-insanas/`, crie uma sala e entre pelo mesmo código em outros navegadores.
+
+Depois de alterar as regras ou o serviço, publique as mudanças pela Lovable antes do próximo deploy no GitHub Pages. A prévia usa o serviço local; o GitHub Pages usa a versão publicada, não o endereço temporário da prévia.
+
+As funções `/_serverFn/*` não podem ser executadas no GitHub Pages. A interface usa HTTP com validação das credenciais de cada cadeira, respostas privadas sem cache e permissão de acesso entre os dois sites.
+
 Quero desenvolver um site chamado "Rei do Caos", um jogo de cartas online multiplayer, em português brasileiro, com foco em humor ácido, combinações absurdas e partidas entre amigos.
 
 1. Conceito do produto

@@ -35,3 +35,5 @@ use the editor.
 - Writes use optimistic concurrency on `rooms.version` with retries. Why: simultaneous actions must not overwrite each other.
 - Live updates: `room_pings` (public, version only) via realtime + 4s polling heartbeat; timers advance lazily in `tick` on every request. Why: no background workers on this stack.
 - Decks: every JSON in `src/decks/` is auto-registered (same format as the original); card ids are `deckId|b|i` / `deckId|w|i`. Why: adding a deck needs no logic change. Deck JSON is imported only server-side.
+- GitHub Pages calls the published Lovable `/api/public/game` HTTP route via `game-client.ts`; other hosts use the same-origin route. Why: static hosting cannot execute TanStack server functions.
+- Both HTTP and RPC delegate to `game-service.server.ts`; HTTP validates input, restricts browser origins and carries anonymous seat tokens in Authorization, with private views still verified by the service. Why: one authoritative game service without exposing room state or privileged keys.

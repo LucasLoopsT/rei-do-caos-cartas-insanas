@@ -1,16 +1,15 @@
 import { useEffect, useRef, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useServerFn } from "@tanstack/react-start";
 import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
-import { doAction, getView, joinRoom } from "@/lib/game.functions";
+import { doAction, getView, joinRoom } from "@/lib/game-client";
 import { getIdentity, meFor } from "@/lib/identity";
 import type { Action, GameView } from "@/lib/game/types";
 
 export function useRoom(code: string) {
   const qc = useQueryClient();
-  const fetchView = useServerFn(getView);
-  const join = useServerFn(joinRoom);
+  const fetchView = getView;
+  const join = joinRoom;
   const [needProfile, setNeedProfile] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
@@ -60,7 +59,7 @@ export function useRoom(code: string) {
     return () => { clearTimeout(t); supabase.removeChannel(ch); };
   }, [code, qc, ready]);
 
-  const run = useServerFn(doAction);
+  const run = doAction;
   const m = useMutation({
     mutationFn: async (action: Action) => {
       const id = getIdentity();
@@ -74,7 +73,7 @@ export function useRoom(code: string) {
 
   // Clock offset so countdowns use server time.
   const offset = q.data ? q.data.serverNow - q.dataUpdatedAt : 0;
-  return { view: q.data ?? null, loading: !ready || q.isLoading, error, needProfile, act: m.mutate, acting: m.isPending, offset };
+  return { view: q.data ?? null, loading: !ready || q.isLoading, error: error ?? q.error?.message ?? null, needProfile, act: m.mutate, acting: m.isPending, offset };
 }
 
 export function useCountdown(deadline: number | null, offset: number) {

@@ -32,7 +32,18 @@ jobs:
         run: bun install --frozen-lockfile
 
       - name: Run tests
-        run: bun run test
+        run: bun run test --maxWorkers=2
+
+      - name: Verify published game service
+        run: |
+          curl --fail --silent --show-error \
+            -X POST \
+            -H 'Content-Type: application/json' \
+            -H 'Origin: https://lucasloopst.github.io' \
+            --data '{"operation":"decks","data":{}}' \
+            'https://rei-do-caos-cartas-insanas.lovable.app/rei-do-caos-cartas-insanas/api/public/game' \
+            -o /tmp/game-service.json
+          bun -e 'const decks = await Bun.file("/tmp/game-service.json").json(); if (!Array.isArray(decks) || !decks.length || !decks.every(d => typeof d.id === "string" && d.black > 0 && d.white > 0)) throw new Error("Publique o serviço de partidas pela Lovable antes de publicar no GitHub Pages.");'
 
       - name: Build application
         run: bun run build

@@ -14,6 +14,7 @@ import { Route as CriarRouteImport } from './routes/criar'
 import { Route as EntrarRouteImport } from './routes/entrar'
 import { Route as PerfilRouteImport } from './routes/perfil'
 import { Route as SalaCodeRouteImport } from './routes/sala/$code'
+import { Route as ApiPublicGameRouteImport } from './routes/api/public/game'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -40,6 +41,11 @@ const SalaCodeRoute = SalaCodeRouteImport.update({
   path: '/sala/$code',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicGameRoute = ApiPublicGameRouteImport.update({
+  id: '/api/public/game',
+  path: '/api/public/game',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -47,6 +53,7 @@ export interface FileRoutesByFullPath {
   '/entrar': typeof EntrarRoute
   '/perfil': typeof PerfilRoute
   '/sala/$code': typeof SalaCodeRoute
+  '/api/public/game': typeof ApiPublicGameRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -54,6 +61,7 @@ export interface FileRoutesByTo {
   '/entrar': typeof EntrarRoute
   '/perfil': typeof PerfilRoute
   '/sala/$code': typeof SalaCodeRoute
+  '/api/public/game': typeof ApiPublicGameRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -62,13 +70,23 @@ export interface FileRoutesById {
   '/entrar': typeof EntrarRoute
   '/perfil': typeof PerfilRoute
   '/sala/$code': typeof SalaCodeRoute
+  '/api/public/game': typeof ApiPublicGameRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/criar' | '/entrar' | '/perfil' | '/sala/$code'
+  fullPaths:
+    '/' | '/criar' | '/entrar' | '/perfil' | '/sala/$code' | '/api/public/game'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/criar' | '/entrar' | '/perfil' | '/sala/$code'
-  id: '__root__' | '/' | '/criar' | '/entrar' | '/perfil' | '/sala/$code'
+  to:
+    '/' | '/criar' | '/entrar' | '/perfil' | '/sala/$code' | '/api/public/game'
+  id:
+    | '__root__'
+    | '/'
+    | '/criar'
+    | '/entrar'
+    | '/perfil'
+    | '/sala/$code'
+    | '/api/public/game'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -77,6 +95,7 @@ export interface RootRouteChildren {
   EntrarRoute: typeof EntrarRoute
   PerfilRoute: typeof PerfilRoute
   SalaCodeRoute: typeof SalaCodeRoute
+  ApiPublicGameRoute: typeof ApiPublicGameRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -116,6 +135,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SalaCodeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/game': {
+      id: '/api/public/game'
+      path: '/api/public/game'
+      fullPath: '/api/public/game'
+      preLoaderRoute: typeof ApiPublicGameRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -125,6 +151,7 @@ const rootRouteChildren: RootRouteChildren = {
   EntrarRoute: EntrarRoute,
   PerfilRoute: PerfilRoute,
   SalaCodeRoute: SalaCodeRoute,
+  ApiPublicGameRoute: ApiPublicGameRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
