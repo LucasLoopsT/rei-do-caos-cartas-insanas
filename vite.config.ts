@@ -17,5 +17,12 @@ export default defineConfig({
 
   tanstackStart: {
     server: { entry: "server" },
+    pages: [{ path: "/" }],
+    prerender: { enabled: true, autoStaticPathsDiscovery: false, crawlLinks: false },
+    spa: {
+      enabled: true,
+      maskPath: "/entrar",
+      prerender: { outputPath: "/_shell" },
+    },
   },
 });

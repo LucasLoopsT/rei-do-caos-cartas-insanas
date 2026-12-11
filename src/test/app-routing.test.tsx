@@ -1,5 +1,5 @@
 import { QueryClient } from "@tanstack/react-query";
-import { createRouter, rootRouteId } from "@tanstack/react-router";
+import { createMemoryHistory, createRouter, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
@@ -12,6 +12,24 @@ describe("App routing", () => {
 
     const matches = router.matchRoutes("/");
 
+    expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
+  });
+
+  it("matches the index at the GitHub Pages repository subpath", () => {
+    const history = createMemoryHistory({
+      initialEntries: ["/rei-do-caos-cartas-insanas/"],
+    });
+    const router = createRouter({
+      routeTree,
+      history,
+      basepath: "/rei-do-caos-cartas-insanas",
+      context: { queryClient: new QueryClient() },
+    });
+
+    const location = router.parseLocation(history.location);
+    const matches = router.matchRoutes(location);
+
+    expect(location.pathname).toBe("/");
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
 });
